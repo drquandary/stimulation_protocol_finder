@@ -1,3 +1,16 @@
-sample_id,value
-1,0.5
-2,1.2
+protocol_id,name,stimulation_type,target_region,clinical_condition,intensity,intensity_unit,frequency,duration_per_session,number_of_sessions,evidence_level,efficacy_rating,contraindications,safety_notes
+1,"High-frequency rTMS for Depression - Left DLPFC",rTMS,"Left Dorsolateral Prefrontal Cortex","Major Depressive Disorder",110,%MST,10,37.5,20,A,4.2,"metallic_implants_head;cardiac_pacemaker;pregnancy","Standard FDA-approved protocol"
+2,"Low-frequency rTMS for Depression - Right DLPFC",rTMS,"Right Dorsolateral Prefrontal Cortex","Major Depressive Disorder",110,%MST,1,20,15,A,3.8,"metallic_implants_head;cardiac_pacemaker;pregnancy","Alternative to left-sided stimulation"
+3,"Theta Burst Stimulation for Depression",TBS,"Left Dorsolateral Prefrontal Cortex","Major Depressive Disorder",80,%AMT,50,3,20,A,4.0,"metallic_implants_head;cardiac_pacemaker;pregnancy","Rapid treatment protocol"
+4,"rTMS for Auditory Hallucinations - Left TPJ",rTMS,"Left Temporoparietal Junction","Schizophrenia - Auditory Hallucinations",90,%MST,1,20,10,B,3.5,"metallic_implants_head;cardiac_pacemaker;pregnancy","Specialized schizophrenia protocol"
+5,"Anodal tDCS for Depression - Left DLPFC",tDCS,"Left Dorsolateral Prefrontal Cortex","Major Depressive Disorder",2.0,mA,,20,12,B,3.2,"skin_conditions;metallic_implants_head","Mild stimulation protocol"
+6,"Cathodal tDCS for Chronic Pain - M1",tDCS,"Primary Motor Cortex","Chronic Pain",2.0,mA,,20,10,C,3.0,"skin_conditions;metallic_implants_head","Pain management protocol"
+7,"Bilateral tDCS for Working Memory",tDCS,"Bilateral Dorsolateral Prefrontal Cortex","Cognitive Enhancement",1.5,mA,,15,5,C,2.8,"skin_conditions;metallic_implants_head","Cognitive training protocol"
+8,"Deep TMS for OCD - Anterior Cingulate",dTMS,"Anterior Cingulate Cortex","Obsessive-Compulsive Disorder",100,%MST,20,20,20,A,4.1,"metallic_implants_head;cardiac_pacemaker;pregnancy","FDA-approved OCD protocol"
+9,"rTMS for PTSD - Right DLPFC",rTMS,"Right Dorsolateral Prefrontal Cortex","Post-Traumatic Stress Disorder",110,%MST,1,20,15,B,3.6,"metallic_implants_head;cardiac_pacemaker;pregnancy","PTSD treatment protocol"
+10,"rTMS for Stroke Rehabilitation - M1",rTMS,"Primary Motor Cortex","Stroke Rehabilitation",90,%MST,10,20,10,B,3.3,"metallic_implants_head;cardiac_pacemaker;pregnancy","Motor recovery protocol"
+11,"High-frequency rTMS for Aphasia",rTMS,"Left Inferior Frontal Gyrus","Aphasia",90,%MST,10,20,15,B,3.4,"metallic_implants_head;cardiac_pacemaker;pregnancy","Language recovery protocol"
+12,"tDCS for Tinnitus - Auditory Cortex",tDCS,"Primary Auditory Cortex","Tinnitus",2.0,mA,,20,10,C,2.9,"skin_conditions;metallic_implants_head","Experimental tinnitus treatment"
+13,"rTMS for Migraine Prevention - M1",rTMS,"Primary Motor Cortex","Migraine",90,%MST,10,20,12,B,3.1,"metallic_implants_head;cardiac_pacemaker;pregnancy","Migraine prevention protocol"
+14,"Anodal tDCS for Fibromyalgia - M1",tDCS,"Primary Motor Cortex","Fibromyalgia",2.0,mA,,20,10,C,2.7,"skin_conditions;metallic_implants_head","Fibromyalgia pain management"
+15,"rTMS for Addiction - Left DLPFC",rTMS,"Left Dorsolateral Prefrontal Cortex","Substance Use Disorder",100,%MST,10,20,15,B,3.2,"metallic_implants_head;cardiac_pacemaker;pregnancy","Addiction treatment protocol"
